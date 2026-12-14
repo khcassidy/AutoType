@@ -3,8 +3,7 @@
 AutoType types text into another window as key presses. Use it where copy and paste do not work, for example in an RDP session or a VM console.
 
 AutoType works in the same way as KeePass auto-type. It does not use the clipboard. It sends real key presses to the window that has the focus, and the RDP client sends those key presses to the remote session.
-
-<img width="646" height="594" alt="image" src="https://github.com/user-attachments/assets/66b84f32-d8ae-4fcc-8327-8dc15e6eb4a5" />
+<img width="646" height="597" alt="image" src="https://github.com/user-attachments/assets/19a233c1-76f4-42a1-9f2f-ce37935cc3cb" />
 
 
 ## Features
